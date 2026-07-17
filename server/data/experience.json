@@ -1,0 +1,138 @@
+[
+  {
+    "id": "edicom",
+    "role": {
+      "fr": "Développeur Full Stack",
+      "en": "Full Stack Developer"
+    },
+    "company": "Edicom",
+    "location": "Casablanca, Maroc",
+    "period": {
+      "fr": "Juin 2026 – Présent",
+      "en": "June 2026 – Present"
+    },
+    "current": true,
+    "points": [
+      {
+        "fr": "Migration d'un monolithe Symfony (VeriData/Telecontact.ma) vers un frontend React/TypeScript avec APIs REST sécurisées",
+        "en": "Migrated a Symfony monolith (VeriData/Telecontact.ma) to a React/TypeScript frontend consuming secured REST APIs"
+      },
+      {
+        "fr": "Maintenance du CRM legacy Symfony 1.x et documentation du workflow de modération des fiches entreprise (diagrammes Mermaid/SVG)",
+        "en": "Maintained the legacy Symfony 1.x CRM and documented the company-listing moderation workflow (Mermaid/SVG diagrams)"
+      },
+      {
+        "fr": "Gestion d'un environnement de développement multi-versions (PHP 5.5 à 8.x, MySQL 5.5 et versions récentes) avec WampServer et Laragon",
+        "en": "Managed a multi-version development environment (PHP 5.5 to 8.x, MySQL 5.5 and recent versions) with WampServer and Laragon"
+      }
+    ]
+  },
+  {
+    "id": "openmind",
+    "role": {
+      "fr": "Développeur Full Stack",
+      "en": "Full Stack Developer"
+    },
+    "company": "Openmind ITS / Efficient Skills",
+    "location": "Casablanca, Maroc",
+    "period": {
+      "fr": "Nov 2024 - Sep 2025",
+      "en": "Nov 2024 - Sep 2025 "
+    },
+    "current": false,
+    "points": [
+      {
+        "fr": "Développement et maintenance d'applications full stack avec Spring Boot (API REST), Angular et PostgreSQL, déployées sur AWS.",
+        "en": "Developed and maintained full stack applications using Spring Boot (REST APIs), Angular, and PostgreSQL, with deployments on AWS."
+      },
+      {
+        "fr": "Collaboration avec les équipes UX/UI pour traduire les maquettes Figma en interfaces accessibles et réutilisables.",
+        "en": "Collaborated with UX/UI designers to translate Figma mockups into accessible interfaces, improving component reusability"
+      },
+      {
+        "fr": "Participation au cycle de vie complet des fonctionnalités : cadrage, développement, revue de code, tests et déploiement.",
+        "en": "Drove end-to-end feature delivery: requirements, design, coding, code review, testing, and production release."
+      },
+      {
+        "fr": "Implication active dans les cérémonies Agile/Scrum et rédaction de documentation technique pour l'onboarding.",
+        "en": "Active participant in Agile/Scrum ceremonies and maintained technical documentation for team onboarding."
+      }
+    ]
+  },
+  {
+    "id": "comarbois",
+    "role": {
+      "fr": "Développeur Web & Mobile",
+      "en": "Web & Mobile Developer"
+    },
+    "company": "Comarbois",
+    "location": "Casablanca, Maroc",
+    "period": {
+      "fr": "Fév 2024 – Nov 2024",
+      "en": "Feb 2024 – Nov 2024"
+    },
+    "current": false,
+    "points": [
+      {
+        "fr": "Pilotage du développement de nouveaux modules du tableau de bord : suivi des stocks, gestion fournisseurs et bons de commande",
+        "en": "Led development of new dashboard modules: stock tracking, supplier management, and purchase orders"
+      },
+      {
+        "fr": "Développement de deux apps React Native : équipes entrepôt (stocks, livraisons, produits endommagés) et commerciaux (prospection, projets, planning visites)",
+        "en": "Built two React Native apps: warehouse teams (stock, deliveries, damaged goods) and sales teams (prospecting, projects, visit scheduling)"
+      },
+      {
+        "fr": "Intégration d'APIs REST MySQL pour la synchronisation en temps réel entre apps mobiles et tableau de bord web",
+        "en": "Integrated REST/MySQL APIs for real-time sync between mobile apps and the web dashboard"
+      },
+      {
+        "fr": "Automatisation de processus manuels pour améliorer la productivité inter-services",
+        "en": "Automated manual processes to improve cross-department productivity"
+      }
+    ]
+  },
+  {
+    "id": "positeams",
+    "role": {
+      "fr": "Développeur Full Stack (Stage)",
+      "en": "Full Stack Developer (Internship)"
+    },
+    "company": "Positeams",
+    "location": "Casablanca, Maroc",
+    "period": {
+      "fr": "Mai – Juil 2023",
+      "en": "May – Jul 2023"
+    },
+    "current": false,
+    "points": [
+      {
+        "fr": "Positeams Admin (MERN stack) : gestion utilisateurs, contrôle d'accès par rôles, tableaux de bord analytiques",
+        "en": "Positeams Admin (MERN stack): user management, role-based access control, analytics dashboards"
+      },
+      {
+        "fr": "Megatouch Admin (PHP, MySQL, MVC) : configuration des jeux et gestion des données utilisateurs",
+        "en": "Megatouch Admin (PHP, MySQL, MVC): game configuration and user data management"
+      }
+    ]
+  },
+  {
+    "id": "bigwall",
+    "role": {
+      "fr": "Développeur Web (Stage)",
+      "en": "Web Developer (Internship)"
+    },
+    "company": "Bigwall Technology",
+    "location": "Marrakech, Maroc",
+    "period": {
+      "fr": "Juin – Août 2022",
+      "en": "Jun – Aug 2022"
+    },
+    "current": false,
+    "points": [
+      {
+        "fr": "Développement de pages web responsive à partir de maquettes Figma en HTML5, CSS3 et React.js",
+        "en": "Built responsive web pages from Figma mockups using HTML5, CSS3, and React.js"
+      }
+    ]
+  }
+]

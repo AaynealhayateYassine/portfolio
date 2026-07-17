@@ -1,0 +1,125 @@
+[
+  {
+    "id": "veridata-migration",
+    "title": {
+      "fr": "Migration VeriData / Telecontact.ma",
+      "en": "VeriData / Telecontact.ma Migration"
+    },
+    "context": { "fr": "Edicom", "en": "Edicom" },
+    "summary": {
+      "fr": "Migration d'un monolithe Symfony 1.x vers un frontend React/TypeScript consommant des APIs REST sécurisées.",
+      "en": "Migrated a Symfony 1.x monolith to a React/TypeScript frontend consuming secured REST APIs."
+    },
+    "points": [
+      {
+        "fr": "Monolithe Symfony 1.x → frontend React 19/TypeScript consommant des APIs REST sécurisées",
+        "en": "Symfony 1.x monolith → React 19/TypeScript frontend consuming secured REST APIs"
+      },
+      {
+        "fr": "Maintenance parallèle du CRM legacy sur plusieurs bases MySQL",
+        "en": "Parallel maintenance of the legacy CRM across multiple MySQL databases"
+      },
+      {
+        "fr": "Documentation du workflow de modération (diagrammes Mermaid/SVG)",
+        "en": "Documented the moderation workflow (Mermaid/SVG diagrams)"
+      }
+    ],
+    "tags": ["React", "TypeScript", "Symfony", "REST API", "MySQL"],
+    "links": { "repo": "", "demo": "" }
+  },
+  {
+    "id": "qbdx",
+    "title": {
+      "fr": "QBDX — Plateforme d'Automatisation Métier",
+      "en": "QBDX — Business Automation Platform"
+    },
+    "context": { "fr": "", "en": "" },
+    "summary": {
+      "fr": "Plateforme full stack automatisant workflows, génération de documents et gestion des accès par rôle.",
+      "en": "Full stack platform automating workflows, document generation, and role-based access management."
+    },
+    "points": [
+      {
+        "fr": "Plateforme full stack (Spring Boot, Angular, PostgreSQL, AWS) automatisant workflows, génération de documents et gestion des accès par rôle",
+        "en": "Full stack platform (Spring Boot, Angular, PostgreSQL, AWS) automating workflows, document generation, and role-based access"
+      },
+      {
+        "fr": "Authentification JWT, chiffrement des données, journalisation des actions pour la sécurité entreprise",
+        "en": "JWT authentication, data encryption, and action logging for enterprise security"
+      }
+    ],
+    "tags": ["Spring Boot", "Angular", "PostgreSQL", "AWS", "JWT"],
+    "links": { "repo": "", "demo": "" }
+  },
+  {
+    "id": "comarbois-warehouse",
+    "title": {
+      "fr": "Comarbois Magasigner — App Mobile Entrepôt",
+      "en": "Comarbois Magasigner — Warehouse Mobile App"
+    },
+    "context": { "fr": "Comarbois", "en": "Comarbois" },
+    "summary": {
+      "fr": "App React Native pour la gestion des stocks, le suivi des livraisons et la déclaration de produits endommagés.",
+      "en": "React Native app for stock management, delivery tracking, and damaged-goods reporting."
+    },
+    "points": [
+      {
+        "fr": "App React Native pour gestion des stocks, suivi des livraisons, déclaration de produits endommagés",
+        "en": "React Native app for stock management, delivery tracking, and damaged-goods reporting"
+      },
+      {
+        "fr": "API PHP/MySQL optimisée avec synchronisation hors-ligne",
+        "en": "Optimized PHP/MySQL API with offline sync"
+      }
+    ],
+    "tags": ["React Native", "PHP", "MySQL", "Offline Sync"],
+    "links": { "repo": "", "demo": "" }
+  },
+  {
+    "id": "comarbois-sales",
+    "title": {
+      "fr": "Suivi Projet — App Mobile Commerciaux",
+      "en": "Project Tracking — Sales Mobile App"
+    },
+    "context": { "fr": "Comarbois", "en": "Comarbois" },
+    "summary": {
+      "fr": "App mobile pour l'enregistrement des visites clients, le pipeline de prospection et le suivi des jalons projets.",
+      "en": "Mobile app for logging client visits, tracking the prospecting pipeline, and following project milestones."
+    },
+    "points": [
+      {
+        "fr": "App mobile pour enregistrement des visites clients, pipeline de prospection, suivi des jalons projets, rapports d'activité",
+        "en": "Mobile app for client visit logging, prospecting pipeline, project milestone tracking, and activity reports"
+      }
+    ],
+    "tags": ["React Native", "PHP", "MySQL"],
+    "links": { "repo": "", "demo": "" }
+  },
+  {
+    "id": "datahub-react",
+    "title": {
+      "fr": "DataHub React",
+      "en": "DataHub React"
+    },
+    "context": {
+      "fr": "Projet personnel",
+      "en": "Personal project"
+    },
+    "summary": {
+      "fr": "Boilerplate de dashboard React réutilisable, avec theming natif CSS et mode sombre.",
+      "en": "Reusable React dashboard boilerplate with CSS-native theming and dark mode."
+    },
+    "points": [
+      {
+        "fr": "Template de dashboard React 19/TS/Vite réutilisable : React Router v7, TanStack Query, Tailwind v4",
+        "en": "Reusable React 19/TS/Vite dashboard template: React Router v7, TanStack Query, Tailwind v4"
+      },
+      {
+        "fr": "Theming natif CSS, mode sombre, routes en lazy-loading",
+        "en": "CSS-native theming, dark mode, lazy-loaded routes"
+      }
+    ],
+    "tags": ["React 19", "TypeScript", "Vite", "Tailwind CSS v4"],
+    "links": { "repo": "", "demo": "" }
+  }
+]

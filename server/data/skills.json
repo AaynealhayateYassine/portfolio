@@ -1,0 +1,113 @@
+[
+  {
+    "id": "frontend",
+    "category": {
+      "fr": "Front-End",
+      "en": "Front-End"
+    },
+    "items": [
+      "Angular",
+      "React",
+      "Vue.js",
+      "TypeScript",
+      "HTML5",
+      "SCSS",
+      "Tailwind",
+      "Bootstrap"
+    ]
+  },
+  {
+    "id": "backend",
+    "category": {
+      "fr": "Back-End",
+      "en": "Back-End"
+    },
+    "items": [
+      "Spring Boot",
+      "Node.js",
+      "Express.js",
+      "Django",
+      "PHP",
+      "Laravel",
+      "Symfony"
+    ]
+  },
+  {
+    "id": "mobile",
+    "category": {
+      "fr": "Mobile",
+      "en": "Mobile"
+    },
+    "items": [
+      "React Native",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": "databases",
+    "category": {
+      "fr": "Bases de données",
+      "en": "Databases"
+    },
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL Server"
+    ]
+  },
+  {
+    "id": "cloud",
+    "category": {
+      "fr": "Cloud",
+      "en": "Cloud"
+    },
+    "items": [
+      "AWS (EC2, S3, RDS)",
+      "APIs REST",
+      "JWT"
+    ]
+  },
+  {
+    "id": "tools",
+    "category": {
+      "fr": "Outils",
+      "en": "Tools"
+    },
+    "items": [
+      "Git",
+      "Jira",
+      "Trello",
+      "Figma",
+      "Postman",
+      "IntelliJ",
+      "VS Code"
+    ]
+  },
+  {
+    "id": "methods",
+    "category": {
+      "fr": "Méthodes",
+      "en": "Methods"
+    },
+    "items": [
+      "Agile/Scrum",
+      "UML",
+      "Merise",
+      "MVC"
+    ]
+  },
+  {
+    "id": "CMS/E-commerce",
+    "category": {
+      "fr": "CMS / E-commerce",
+      "en": "CMS / E-commerce"
+    },
+    "items":[
+      "Wordpress",
+      "Woocommerce",
+      "Youcan", 
+      "Shopify",
+      "Wix"
+    ]
+  }
+]

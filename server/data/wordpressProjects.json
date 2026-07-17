@@ -1,0 +1,87 @@
+[
+  {
+    "id": "digandload",
+    "title": { "fr": "Dig And Load", "en": "Dig And Load" },
+    "url": "https://digandload.shop/",
+    "screenshot": "/images/projects/digandload.png",
+    "summary": {
+      "fr": "Boutique WooCommerce vendant du matériel d'atelier automobile (ponts élévateurs 2/4 colonnes, démonte-pneus, équilibreuses) à des clients américains.",
+      "en": "WooCommerce store selling automotive workshop equipment (2/4-post car lifts, tire changers, wheel aligners) to US customers."
+    },
+    "points": [
+      {
+        "fr": "Catalogue produits, catégories et vitrine construits sur WordPress/WooCommerce",
+        "en": "Built the product catalog, categories, and storefront on WordPress/WooCommerce"
+      }
+    ],
+    "tags": ["WordPress", "WooCommerce", "E-commerce"]
+  },
+  {
+    "id": "surcoma",
+    "title": { "fr": "Surcoma", "en": "Surcoma" },
+    "url": "https://surcoma.com/",
+    "screenshot": "/images/projects/surcoma.png",
+    "summary": {
+      "fr": "Boutique en ligne de tapis berbères marocains faits main, expédiés dans le monde entier, avec filtres taille/couleur/collection et programme professionnel.",
+      "en": "Online store for handmade Moroccan Berber rugs, shipping worldwide, with size/color/collection filtering and a trade program."
+    },
+    "points": [
+      {
+        "fr": "Boutique construite sur Shopify avec filtrage produit et programme professionnel dédié",
+        "en": "Built on Shopify with product filtering and a dedicated trade program"
+      }
+    ],
+    "tags": ["Shopify", "E-commerce"]
+  },
+  {
+    "id": "dada-tv",
+    "title": { "fr": "DADAⁱ TV", "en": "DADAⁱ TV" },
+    "url": "https://www.dada-tv.com/",
+    "screenshot": "/images/projects/dada-tv.png",
+    "summary": {
+      "fr": "Site vidéo/média pour une émission de commentaire et d'analyse football (Mondial/Botola), avec listes de vidéos intégrées.",
+      "en": "Video/media site for a football (World Cup/Botola) commentary and analysis show, with embedded video listings."
+    },
+    "points": [
+      {
+        "fr": "Construit sur WordPress avec le page builder WPBakery",
+        "en": "Built on WordPress with the WPBakery page builder"
+      }
+    ],
+    "tags": ["WordPress", "WPBakery", "Media Site"]
+  },
+  {
+    "id": "ouadihdada",
+    "title": { "fr": "Ouadih Dada", "en": "Ouadih Dada" },
+    "url": "https://ouadihdada.com/",
+    "screenshot": "/images/projects/ouadihdada.png",
+    "summary": {
+      "fr": "Site personnel d'un présentateur/auteur TV marocain : bio, livres publiés (vente via WooCommerce), inscription newsletter, liens vers DADAⁱ TV.",
+      "en": "Personal site for a Moroccan TV anchor/author: bio, published books (sold via WooCommerce), newsletter signup, links to DADAⁱ TV."
+    },
+    "points": [
+      {
+        "fr": "Construit sur WordPress avec Slider Revolution et WooCommerce, en collaboration avec une agence partenaire",
+        "en": "Built on WordPress with Slider Revolution and WooCommerce, in collaboration with a partner agency"
+      }
+    ],
+    "tags": ["WordPress", "WooCommerce", "Slider Revolution"]
+  },
+  {
+    "id": "epdent",
+    "title": { "fr": "EPDENT", "en": "EPDENT" },
+    "url": "https://epdent.ma/",
+    "screenshot": "/images/projects/epdent.png",
+    "summary": {
+      "fr": "Site vitrine pour l'École Professionnelle de Prothésiste Dentaire : présentation du métier, formations, débouchés, lauréats et inscription en ligne.",
+      "en": "Showcase site for a dental prosthetics professional school: program overview, training tracks, career outcomes, alumni, and online enrollment."
+    },
+    "points": [
+      {
+        "fr": "Construit sur WordPress avec sections Métier, Formation, Débouchés, Lauréats et Blog",
+        "en": "Built on WordPress with dedicated sections for the program, training, outcomes, alumni, and blog"
+      }
+    ],
+    "tags": ["WordPress"]
+  }
+]

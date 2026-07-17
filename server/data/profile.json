@@ -1,0 +1,36 @@
+{
+  "name": "Yassine Aayne Alhayate",
+  "title": {
+    "fr": "Développeur Full Stack — Front-End / Back-End / Mobile",
+    "en": "Full Stack Developer — Front-End / Back-End / Mobile"
+  },
+  "location": {
+    "fr": "Casablanca, Maroc",
+    "en": "Casablanca, Morocco"
+  },
+  "email": "yassin.aaynealhayate@gmail.com",
+  "phone": "+212 604 997 339",
+  "github": "https://github.com/AaynealhayateYassine",
+  "linkedin": "https://www.linkedin.com/in/yassine-aaynealhayate/",
+  "photo": "/images/profile.jpeg",
+  "languages": [
+    { "fr": "Arabe (langue maternelle)", "en": "Arabic (native)" },
+    { "fr": "Français (professionnel)", "en": "French (professional)" },
+    { "fr": "Anglais (professionnel)", "en": "English (professional)" }
+  ],
+  "interests": [
+    { "fr": "Football", "en": "Football" },
+    { "fr": "Musique", "en": "Music" },
+    { "fr": "Actualités Tech", "en": "Tech news" },
+    { "fr": "Cinéma", "en": "Cinema" },
+    { "fr": "Arts Martiaux Mixtes", "en": "Mixed martial arts" }
+  ],
+  "bio": {
+    "fr": "Développeur full stack basé à Casablanca, je passe mes journées à faire dialoguer l'ancien et le nouveau : migrer un monolithe Symfony 1.x vers une architecture React/TypeScript consommant des APIs REST sécurisées, tout en maintenant le legacy qui tourne encore en production. Ce même réflexe — comprendre un système existant, puis le faire évoluer sans rien casser — se retrouve dans mon travail mobile (React Native) et web (Angular, Spring Boot, PostgreSQL).",
+    "en": "I'm a full stack developer based in Casablanca, and most of my working days are spent bridging old and new: migrating a Symfony 1.x monolith to a React/TypeScript architecture consuming secured REST APIs, while keeping the legacy system running in production. That same instinct — understand what exists, then evolve it without breaking anything — carries into my mobile work (React Native) and web work (Angular, Spring Boot, PostgreSQL)."
+  },
+  "diff": {
+    "removed": ["Symfony 1.x", "PHP 5.5", "Doctrine 1"],
+    "added": ["React 19", "TypeScript", "Secured REST API"]
+  }
+}

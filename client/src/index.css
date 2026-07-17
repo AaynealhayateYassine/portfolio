@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  /* Utility names map to runtime CSS vars (set below) so the palette can switch at runtime */
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-accent-copper: var(--accent-copper);
+  --color-accent-copper-hover: var(--accent-copper-hover);
+  --color-accent-signal: var(--accent-signal);
+  --color-diff-remove: var(--diff-remove);
+  --color-border: var(--border);
+
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans: "Inter", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Dark — grounded in the migration/telecom concept, not a generic AI default. This is the default look. */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0f14;
+  --surface: #121820;
+  --surface-hover: #171f29;
+  --text: #e7ecef;
+  --text-muted: #7c8a97;
+  --accent-copper: #b8622e;
+  --accent-copper-hover: #cc6f34;
+  --accent-signal: #3fa796;
+  --diff-remove: #8a4a4a;
+  --border: #202a35;
+}
+
+/* Light — same hues, deepened where needed to hold contrast on a light surface */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f7f8;
+  --surface: #ffffff;
+  --surface-hover: #eef1f3;
+  --text: #10151b;
+  --text-muted: #55636f;
+  --accent-copper: #a8541f;
+  --accent-copper-hover: #954a1a;
+  --accent-signal: #1f8577;
+  --diff-remove: #a23b3b;
+  --border: #dde2e6;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-signal);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

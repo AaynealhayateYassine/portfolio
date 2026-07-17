@@ -1,0 +1,41 @@
+[
+  {
+    "id": "youcode",
+    "program": {
+      "fr": "Formation Développeur Web & Mobile",
+      "en": "Web & Mobile Developer Training"
+    },
+    "school": "Youcode",
+    "location": "Safi, Maroc",
+    "period": {
+      "fr": "Sep 2022 – Avr 2024",
+      "en": "Sep 2022 – Apr 2024"
+    }
+  },
+  {
+    "id": "isgi",
+    "program": {
+      "fr": "Technicien Spécialisé en Développement Informatique",
+      "en": "Specialized Technician in Computer Development"
+    },
+    "school": "ISGI",
+    "location": "Marrakech, Maroc",
+    "period": {
+      "fr": "Sep 2019 – Juil 2021",
+      "en": "Sep 2019 – Jul 2021"
+    }
+  },
+  {
+    "id": "bac",
+    "program": {
+      "fr": "Baccalauréat, Sciences Physiques",
+      "en": "Baccalaureate, Physical Sciences"
+    },
+    "school": "Lycée Chouiter",
+    "location": "Marrakech, Maroc",
+    "period": {
+      "fr": "Juin 2018",
+      "en": "Jun 2018"
+    }
+  }
+]
