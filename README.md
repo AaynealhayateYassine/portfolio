@@ -27,9 +27,12 @@ similar script if a client site's design changes and the screenshot needs refres
 
 ## Run locally
 
+The repo is an npm workspace (root `package.json` → `client`, `server`), so a single install at
+the root covers both:
+
 ```bash
-npm run install:all   # installs client + server deps
-npm run dev            # runs Express (3001) + Vite dev server (5173) together
+npm install   # installs client + server deps (workspaces)
+npm run dev    # runs Express (3001) + Vite dev server (5173) together
 ```
 
 Open http://localhost:5173 — the Vite dev server proxies `/api/*` to Express on 3001.
@@ -47,9 +50,16 @@ Open http://localhost:3001 — one process serves both the API and the built sit
 
 Single-server option (simplest, one deploy target):
 - Push to a Node host (Render, Railway, Fly.io, a VPS, etc).
-- Build command: `npm run build`
+- Build command: `npm install && npm run build` (most platforms, including Render, run `npm
+  install` at the repo root by default before any custom build command — the npm workspaces setup
+  means that alone already installs `client/` and `server/`'s dependencies, including
+  `client`'s build-time tools like `typescript`/`vite`, which live in `dependencies` rather than
+  `devDependencies` specifically so they survive a `NODE_ENV=production` install).
 - Start command: `npm start`
 - Set `PORT` if the platform requires a specific port (defaults to 3001).
+- If you're redeploying after an earlier failed build, use your platform's "clear cache and
+  deploy" option once — a stale `node_modules` from a broken earlier attempt can otherwise persist
+  in the build cache and mask a fix.
 
 Split option (if preferred later):
 - Deploy `client/` (after `npm run build` inside it) to Vercel/Netlify as a static site.
